@@ -61,7 +61,7 @@ export default function ProjectsPage() {
               maxWidth: "480px",
               marginTop: "24px",
             }}>
-              Index of structural models, digital architecture, and deployed mechanisms.
+              Production applications and platforms built across AI, backend systems, and full-stack product engineering.
             </p>
           </div>
         </FadeIn>

@@ -116,24 +116,28 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
         paddingTop: "8px",
       }}>
         <div style={{ display: "flex", gap: "16px" }}>
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.1em", display: "flex", alignItems: "center", gap: "4px", color: "var(--color-text-primary)" }}
-          >
-            [ SRC ]
-          </a>
-          <a
-            href={project.liveUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(e) => e.stopPropagation()}
-            style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.1em", display: "flex", alignItems: "center", gap: "4px", color: "var(--color-text-primary)" }}
-          >
-            <ExternalLink size={12} /> EXT
-          </a>
+          {project.githubUrl && project.githubUrl !== "#" && (
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.1em", display: "flex", alignItems: "center", gap: "4px", color: "var(--color-text-primary)" }}
+            >
+              [ SRC ]
+            </a>
+          )}
+          {project.liveUrl && project.liveUrl !== "#" && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              style={{ fontSize: "10px", textTransform: "uppercase", letterSpacing: "0.1em", display: "flex", alignItems: "center", gap: "4px", color: "var(--color-text-primary)" }}
+            >
+              <ExternalLink size={12} /> EXT
+            </a>
+          )}
         </div>
       </div>
     </motion.div>

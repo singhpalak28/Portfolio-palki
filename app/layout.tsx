@@ -11,8 +11,9 @@ const jbMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Palak Singh — Structural / Fullstack",
-  description: "Architectural blueprint portfolio of Palak Singh.",
+  title: "Palak Singh — Full-Stack Software Engineer",
+  description:
+    "Portfolio of Palak Singh, a Full-Stack Software Engineer (Java/React) based in Bengaluru, India. Experience in production web applications, APIs, and scalable backend systems.",
 };
 
 export default function RootLayout({

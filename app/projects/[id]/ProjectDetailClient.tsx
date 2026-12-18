@@ -150,49 +150,53 @@ export default function ProjectDetailClient({ project, prevProject, nextProject 
             {/* Action buttons */}
             <FadeIn delay={0.25}>
               <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
-                <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
-                  <motion.div
-                    whileHover={{ y: -2, transition: { type: "spring", stiffness: 400, damping: 10 } }}
-                    whileTap={{ scale: 0.95 }}
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "12px",
-                      padding: "12px 24px",
-                      background: "var(--color-text-primary)",
-                      color: "var(--color-bg)",
-                      fontSize: "11px",
-                      fontWeight: 600,
-                      cursor: "crosshair",
-                      letterSpacing: "0.15em",
-                      textTransform: "uppercase",
-                    }}
-                  >
-                    <ExternalLink size={14} /> DEPLOYMENT
-                  </motion.div>
-                </a>
-                <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
-                  <motion.div
-                    whileHover={{ y: -2, transition: { type: "spring", stiffness: 400, damping: 10 } }}
-                    whileTap={{ scale: 0.95 }}
-                    style={{
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "12px",
-                      padding: "12px 24px",
-                      border: "1px solid var(--color-border)",
-                      background: "transparent",
-                      color: "var(--color-text-primary)",
-                      fontSize: "11px",
-                      fontWeight: 600,
-                      cursor: "crosshair",
-                      letterSpacing: "0.15em",
-                      textTransform: "uppercase",
-                    }}
-                  >
-                    <GitHubIcon size={14} /> REPOSITORY
-                  </motion.div>
-                </a>
+                {project.liveUrl && project.liveUrl !== "#" && (
+                  <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
+                    <motion.div
+                      whileHover={{ y: -2, transition: { type: "spring", stiffness: 400, damping: 10 } }}
+                      whileTap={{ scale: 0.95 }}
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "12px",
+                        padding: "12px 24px",
+                        background: "var(--color-text-primary)",
+                        color: "var(--color-bg)",
+                        fontSize: "11px",
+                        fontWeight: 600,
+                        cursor: "crosshair",
+                        letterSpacing: "0.15em",
+                        textTransform: "uppercase",
+                      }}
+                    >
+                      <ExternalLink size={14} /> DEPLOYMENT
+                    </motion.div>
+                  </a>
+                )}
+                {project.githubUrl && project.githubUrl !== "#" && (
+                  <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>
+                    <motion.div
+                      whileHover={{ y: -2, transition: { type: "spring", stiffness: 400, damping: 10 } }}
+                      whileTap={{ scale: 0.95 }}
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "12px",
+                        padding: "12px 24px",
+                        border: "1px solid var(--color-border)",
+                        background: "transparent",
+                        color: "var(--color-text-primary)",
+                        fontSize: "11px",
+                        fontWeight: 600,
+                        cursor: "crosshair",
+                        letterSpacing: "0.15em",
+                        textTransform: "uppercase",
+                      }}
+                    >
+                      <GitHubIcon size={14} /> REPOSITORY
+                    </motion.div>
+                  </a>
+                )}
               </div>
             </FadeIn>
           </div>
