@@ -24,6 +24,7 @@ const publication = (data as any).publication as {
   title: string;
   publisher: string;
   year: string;
+  url?: string;
 };
 const education = (data as any).education as {
   degree: string;
@@ -431,52 +432,33 @@ export default function HomePage() {
             <SectionLabel spec="[ SPEC.02 // EXPERIENCE ]" title="Professional record." />
           </FadeIn>
 
-          <div style={{ display: "flex", flexDirection: "column", gap: "48px" }}>
+          <div style={{ display: "flex", flexDirection: "column", gap: "0" }}>
             {experience.map((exp, idx) => (
               <FadeIn key={idx} delay={idx * 0.1}>
-                <div style={{ borderTop: "1px solid var(--color-border)", paddingTop: "24px" }}>
+                <div
+                  style={{
+                    borderTop: "1px solid var(--color-border)",
+                    padding: "24px 0",
+                    display: "flex",
+                    justifyContent: "space-between",
+                    gap: "16px",
+                    alignItems: "flex-start",
+                    flexWrap: "wrap",
+                  }}
+                >
                   <div
                     style={{
-                      display: "flex",
-                      justifyContent: "space-between",
-                      gap: "16px",
-                      alignItems: "flex-start",
-                      flexWrap: "wrap",
-                      marginBottom: "8px",
+                      fontSize: "14px",
+                      fontWeight: 600,
+                      textTransform: "uppercase",
+                      letterSpacing: "0.05em",
+                      color: "var(--color-text-primary)",
                     }}
                   >
-                    <div>
-                      <div
-                        style={{
-                          fontSize: "14px",
-                          fontWeight: 600,
-                          textTransform: "uppercase",
-                          letterSpacing: "0.05em",
-                          color: "var(--color-text-primary)",
-                          marginBottom: "6px",
-                        }}
-                      >
-                        {exp.role}
-                      </div>
-                      <div style={{ fontSize: "12px", color: "var(--color-text-primary)", letterSpacing: "0.05em" }}>
-                        {exp.company} — {exp.location}
-                      </div>
-                    </div>
-                    <div style={{ fontSize: "10px", letterSpacing: "0.15em", textTransform: "uppercase", color: "var(--color-text-primary)" }}>
-                      {exp.period}
-                    </div>
+                    {exp.role}
                   </div>
-                  <div style={{ marginTop: "20px", display: "flex", flexDirection: "column", gap: "12px" }}>
-                    {exp.highlights.map((h, i) => (
-                      <div key={i} style={{ display: "flex", gap: "16px", alignItems: "flex-start" }}>
-                        <span style={{ fontSize: "10px", letterSpacing: "0.1em", minWidth: "20px", paddingTop: "3px" }}>
-                          {(i + 1).toString().padStart(2, "0")}
-                        </span>
-                        <p style={{ fontSize: "13px", lineHeight: 1.75, color: "var(--color-text-primary)", margin: 0 }}>
-                          {h}
-                        </p>
-                      </div>
-                    ))}
+                  <div style={{ fontSize: "12px", color: "var(--color-text-primary)", letterSpacing: "0.05em" }}>
+                    {exp.company}
                   </div>
                 </div>
               </FadeIn>
@@ -644,7 +626,18 @@ export default function HomePage() {
                 </span>
                 <div style={{ display: "flex", flexDirection: "column", gap: "8px" }}>
                   <div style={{ fontSize: "14px", fontWeight: 600, color: "var(--color-text-primary)", lineHeight: 1.5 }}>
-                    {publication.title}
+                    {publication.url ? (
+                      <a
+                        href={publication.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "4px" }}
+                      >
+                        {publication.title}
+                      </a>
+                    ) : (
+                      publication.title
+                    )}
                   </div>
                   <div style={{ fontSize: "12px", color: "var(--color-text-primary)", letterSpacing: "0.05em" }}>
                     {publication.publisher} — {publication.year}

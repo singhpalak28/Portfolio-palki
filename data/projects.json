@@ -99,7 +99,7 @@
       "year": "2026",
       "status": "Completed",
       "liveUrl": "#",
-      "githubUrl": "#",
+      "githubUrl": "https://github.com/ByteBrewer101/RAG_bot",
       "thumbnail": "/projects/convox.png",
       "featured": true,
       "highlights": [
@@ -132,7 +132,7 @@
       "year": "2026",
       "status": "MVP",
       "liveUrl": "#",
-      "githubUrl": "#",
+      "githubUrl": "https://github.com/ByteBrewer101/AI_tutor",
       "thumbnail": "/projects/nuro.png",
       "featured": true,
       "highlights": [
@@ -165,7 +165,7 @@
       "year": "2025",
       "status": "Completed",
       "liveUrl": "#",
-      "githubUrl": "#",
+      "githubUrl": "https://github.com/singhpalak28/ai-web-builder",
       "thumbnail": "/projects/ai-webbuilder.png",
       "featured": true,
       "highlights": [
@@ -178,6 +178,37 @@
         "schemaValid": "100%",
         "loadTime": "-40%"
       }
+    },
+    {
+      "id": "co-watch",
+      "title": "Co-Watch",
+      "shortDesc": "Collaborative video-watching platform for synchronized YouTube sessions in shared rooms.",
+      "longDesc": "Co-Watch is a collaborative video-watching platform that allows users to watch YouTube videos together in a shared virtual room, regardless of their physical location. Users can create a room, invite friends, share YouTube videos, and enjoy a synchronized watch experience with real-time collaboration across independent room-based sessions.",
+      "tags": [
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "Socket.IO",
+        "WebSockets",
+        "YouTube IFrame API"
+      ],
+      "category": "Real-Time / Web App",
+      "year": "2025",
+      "status": "Completed",
+      "liveUrl": "#",
+      "githubUrl": "https://github.com/ByteBrewer101/co-watch",
+      "thumbnail": "/projects/co-watch.png",
+      "featured": true,
+      "highlights": [
+        "Create and join watch rooms using a unique room ID or invitation link",
+        "Synchronized YouTube playback in a shared room experience",
+        "Real-time collaboration and participant updates with Socket.IO/WebSockets",
+        "Independent room-based sessions with a simple, interactive interface"
+      ],
+      "metrics": {
+        "sync": "Real-time",
+        "rooms": "Shared"
+      }
     }
   ],
   "achievements": [
@@ -188,7 +219,8 @@
   "publication": {
     "title": "Denoising Diffusion Probabilistic Model with Fashion-MNIST",
     "publisher": "Springer (Scopus Indexed)",
-    "year": "2025"
+    "year": "2025",
+    "url": "https://link.springer.com/chapter/10.1007/978-981-96-3942-7_32"
   },
   "education": [
     {
